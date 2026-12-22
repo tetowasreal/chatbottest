@@ -1,0 +1,15 @@
+{
+  "id_field": "\uc774\ub984",
+  "text_fields": ["\uc774\ub984", "\uc6d0\uc5b4 \uc774\ub984", "\uc5d4\uc9c4", "\uac1c\ubc1c\u00b7\ud310\ub9e4", "\uc74c\uc131 \uc81c\uacf5", "\uc678\ud615", "\ud2b9\uc9d5", "\ub300\ud45c\uace1"],
+  "numeric_fields": [],
+  "filter_fields": ["\uc5d4\uc9c4", "\uac1c\ubc1c\u00b7\ud310\ub9e4", "\uc74c\uc131 \uc81c\uacf5", "\ub300\ud45c\uace1"],
+  "display_fields": ["\uc774\ub984", "\uc6d0\uc5b4 \uc774\ub984", "\uc5d4\uc9c4", "\uac1c\ubc1c\u00b7\ud310\ub9e4", "\uccab \ucd9c\uc2dc", "\uc74c\uc131 \uc81c\uacf5", "\ub300\ud45c\uace1"],
+  "doc_summary": "\ubbf8\ucfe0, \ub9b0\u00b7\ub80c, \ud14c\ud1a0 \ub4f1 \uc74c\uc131\ud569\uc131 \uc18c\ud504\ud2b8\uc6e8\uc5b4 \uce90\ub9ad\ud130 28\uba85\uc758 \uc5d4\uc9c4, \uac1c\ubc1c\uc0ac, \uccab \ucd9c\uc2dc\uc77c, \uc131\uc6b0, \uc678\ud615, \ud2b9\uc9d5, \ub300\ud45c\uace1 \uc815\ubcf4\ub97c \uc815\ub9ac\ud55c \ud45c",
+  "default_top_k": 6,
+  "query_task": "Find voice synthesis characters matching a question about their engine, developer, release date, voice provider, appearance, traits, or signature songs.",
+  "slug": "eumseonghapseong-kaerikteo",
+  "document": "\uc74c\uc131\ud569\uc131_\uce90\ub9ad\ud130.csv",
+  "obot_template_version": "1.0.0",
+  "config_source": "claude",
+  "obot_base_url": "https://obot.https.gsmsv.site/api/v1"
+}

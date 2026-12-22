@@ -1,0 +1,15 @@
+{
+  "id_field": "\uc774\ub984",
+  "text_fields": ["\uc774\ub984", "\uc6d0\uc5b4 \uc774\ub984", "\uc885\uc871", "\ub2a5\ub825", "\uc678\ud615", "\ud2b9\uc9d5", "\uad00\uacc4", "\ud14c\ub9c8\uace1"],
+  "numeric_fields": [],
+  "filter_fields": ["\uc885\uc871", "\uccab \ub4f1\uc7a5"],
+  "display_fields": ["\uc774\ub984", "\uc6d0\uc5b4 \uc774\ub984", "\uc885\uc871", "\ub2a5\ub825", "\uccab \ub4f1\uc7a5", "\ud14c\ub9c8\uace1"],
+  "doc_summary": "\ub3d9\ubc29 \ud504\ub85c\uc81d\ud2b8 \uce90\ub9ad\ud130 56\uba85\uc758 \uc774\ub984, \uc6d0\uc5b4 \uc774\ub984, \uc885\uc871, \ub2a5\ub825, \uccab \ub4f1\uc7a5 \uc791\ud488, \uc678\ud615, \ud2b9\uc9d5, \uad00\uacc4, \ud14c\ub9c8\uace1\uc744 \uc815\ub9ac\ud55c \ud45c",
+  "default_top_k": 6,
+  "query_task": "Find Touhou Project characters matching a question about their species, ability, first appearance, appearance, traits, relationships, or theme song, or count/list characters by such attributes.",
+  "slug": "dongbangpeurojekteu-kaerikteo",
+  "document": "\ub3d9\ubc29\ud504\ub85c\uc81d\ud2b8_\uce90\ub9ad\ud130.csv",
+  "obot_template_version": "1.0.0",
+  "config_source": "claude",
+  "obot_base_url": "https://obot.https.gsmsv.site/api/v1"
+}
